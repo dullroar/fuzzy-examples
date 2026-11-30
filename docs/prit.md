@@ -1,5 +1,5 @@
 ---
-gist: "Read when: the user says \"PR it\" or runs /prit, or you must change how a branch is pushed, merged and cleaned up."
+gist: "Read when: the user says PR it or runs /prit, or you must change how a branch is pushed, merged and cleaned up."
 ---
 # prit: "PR it"
 
