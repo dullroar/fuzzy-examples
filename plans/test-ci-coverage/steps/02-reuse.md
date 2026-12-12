@@ -1,6 +1,6 @@
 ---
 id: 02-reuse
-status: pending
+status: done
 depends_on: [01-baseline]
 touches:
   - "plans/test-ci-coverage/records/assertions.md"
@@ -8,7 +8,7 @@ touches:
 lane: none
 gate: "test -s plans/test-ci-coverage/records/assertions.md && test -s plans/test-ci-coverage/records/reuse.md && python3 scripts/plan_preflight.py --all"
 requirements: [R2]
-evidence: ""
+evidence: "Measured no-change: hosted preflight already reads and parses each of nine steps once. Local index checks had 17 README reads including eight repeats and 0.010 s cumulative profiling cost. Distinct CLI, graph, link and validation boundaries retained. Three full local sequences passed in 0.54, 0.53 and 0.57 s; no assertion removed."
 ---
 
 # Reuse metadata and consolidate equivalent assertions
