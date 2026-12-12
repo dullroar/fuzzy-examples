@@ -6,3 +6,7 @@ Some of the examples out of the [*Fuzzy Data Matching with SQL*](https://www.ore
 
 The *Setup* directory contains DDL to create the necessary schemas and tables and populate the tables with the data used in the book. They should work as-is on
 most RDBMSes, but were generated using SQL Server Management Studio.
+
+## Acknowledgement
+
+Some ideas here were taken from [Ponytail](https://github.com/DietrichGebert/ponytail) with great gratitude.

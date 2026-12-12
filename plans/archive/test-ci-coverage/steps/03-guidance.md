@@ -1,6 +1,6 @@
 ---
 id: 03-guidance
-status: pending
+status: done
 depends_on: [02-reuse]
 touches:
   - "AGENTS.md"
@@ -13,7 +13,7 @@ touches:
 lane: none
 gate: "test -s plans/test-ci-coverage/records/review.md && cmp .agents/skills/review/SKILL.md .claude/skills/review/SKILL.md && python3 scripts/plan_preflight.py --all"
 requirements: [R3]
-evidence: ""
+evidence: "Fresh read-only Terra review of da44c92 found no material issues. Reviewed measured no-change, distinct controls, static SQL scope and exact template guidance. Both review skills match; context and preflight pass."
 ---
 
 # Write maintenance rules and review the candidate
