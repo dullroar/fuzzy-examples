@@ -1,13 +1,13 @@
 ---
 id: 01-baseline
-status: pending
+status: done
 depends_on: []
 touches:
   - "plans/test-ci-coverage/records/baseline.md"
 lane: none
 gate: "test -s plans/test-ci-coverage/records/baseline.md && python3 scripts/plan_preflight.py --all"
 requirements: [R1]
-evidence: ""
+evidence: "Exact f2bbc96: three preflight, context and 12-test unittest passes. Exact hosted main preflight successful. Nine unique step reads and parses once each. Twelve isolated CLI subprocesses cover different regression paths; SQL excerpts verified statically and no SQL execution lane is defined."
 ---
 
 # Measure the complete current gate
