@@ -1,6 +1,6 @@
 ---
 id: f01-declare
-status: pending
+status: done
 depends_on: []
 touches:
   - test-levels.toml
@@ -12,7 +12,7 @@ requirements: [R1]
 gate: (test -s test-levels.toml && grep -q '^validator: ok$' plans/test-levels/records/declare.md && grep -q '^full-level: passed$' plans/test-levels/records/declare.md && grep -q '^verdict: fresh$' plans/test-levels/records/declare.md && grep -Eq '^runner-commit: [0-9a-f]{40}$' plans/test-levels/records/declare.md || (! test -e test-levels.toml && grep -q '^declaration: not-applicable$' plans/test-levels/records/declare.md && grep -q '^reason: .' plans/test-levels/records/declare.md)) && (test ! -f scripts/build_indexes.py || python3 scripts/build_indexes.py --check) && python3 scripts/plan_preflight.py plans/test-levels && (test ! -f scripts/check_context.py || python3 scripts/check_context.py) && git diff --check
 claimed_by: ""
 claimed_at: ""
-evidence: ""
+evidence: "Gate parts passed 2026-12-15: declaration checks, plan_preflight plans/test-levels (0 errors), check_context.py ok, git diff --check clean. Full level CHECK PASSED, verdict fresh."
 ---
 
 # Declare the full level, or record not applicable
@@ -42,4 +42,9 @@ If you cannot finish, write "Resume notes" below. Keep the status `in_progress`.
 
 ## Resume notes
 
-(none)
+- Declaration commit: `2a82005` (`test-levels.toml`, level `full`, three commands, `timeout_minutes = 10`).
+- Runner commit: `a47f0d493f0858d3a567b382e79c1f28efc0c84a`.
+- `levels.py validate`: `levels: ok`.
+- `checkpoint.py check ... --level full`: `CHECK PASSED` in 0.6 s.
+- `evidence.py status`: `verdict fresh`.
+- Skipped: `scripts/build_indexes.py` (file absent). Hosted `preflight` job (not run here).
