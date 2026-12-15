@@ -10,9 +10,9 @@ touches:
 lane: none
 requirements: [R1]
 gate: (test -s test-levels.toml && grep -q '^validator: ok$' plans/test-levels/records/declare.md && grep -q '^full-level: passed$' plans/test-levels/records/declare.md && grep -q '^verdict: fresh$' plans/test-levels/records/declare.md && grep -Eq '^runner-commit: [0-9a-f]{40}$' plans/test-levels/records/declare.md || (! test -e test-levels.toml && grep -q '^declaration: not-applicable$' plans/test-levels/records/declare.md && grep -q '^reason: .' plans/test-levels/records/declare.md)) && (test ! -f scripts/build_indexes.py || python3 scripts/build_indexes.py --check) && python3 scripts/plan_preflight.py plans/test-levels && (test ! -f scripts/check_context.py || python3 scripts/check_context.py) && git diff --check
-claimed_by: ""
-claimed_at: ""
-evidence: "Gate parts passed 2026-12-15: declaration checks, plan_preflight plans/test-levels (0 errors), check_context.py ok, git diff --check clean. Full level CHECK PASSED, verdict fresh."
+claimed_by: claude cli-default
+claimed_at: "2026-12-15T16:22:35Z"
+evidence: gate passed 2026-12-15 at tree 6578b85a0bab (driver-verified)
 ---
 
 # Declare the full level, or record not applicable
