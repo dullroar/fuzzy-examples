@@ -1,0 +1,9 @@
+schema_version = 1
+
+[levels.full]
+commands = [
+  "python3 scripts/plan_preflight.py --all",
+  "python3 scripts/check_context.py",
+  "python3 -m unittest discover -s tests -v",
+]
+timeout_minutes = 10
