@@ -18,7 +18,7 @@ Run `scripts/prit-01-check.sh`.
 
 - Exit 0: go to step 2. If the output has a `NOTE:` line about "behind", merge `origin/<default>` into the branch, resolve any conflict with the user, and run the check again.
 - Exit 3: the tree has uncommitted files. For each group (staged, unstaged, untracked), tell the user in plain words what the files are and recommend one action: commit, discard or stash. Wait for the answer. Then do what the user chose. Show the exact file list before any discard. Run the check again until it exits 0.
-- A `PLAN-END candidate:` line: ask whether the plan is finished (the end of the whole plan, not of one step). If yes, run `git mv plans/<name> plans/archive/<name>`, then `python3 scripts/build_indexes.py` and `python3 scripts/check_context.py` if those scripts exist. Commit with the message `plan(<name>): archive`. Run the check again. If the repository has no `plans/` folder, skip this.
+- A `PLAN-END candidate:` line: ask whether the plan is finished (the end of the whole plan, not of one step). If yes, run `git mv plans/<name> plans/archive/<name>`, then `python3 scripts/build_context_indexes.py` and `python3 scripts/check_context.py` if those scripts exist. Commit with the message `plan(<name>): archive`. Run the check again. If the repository has no `plans/` folder, skip this.
 
 ## 2. Push
 
