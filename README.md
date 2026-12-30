@@ -4,8 +4,10 @@ For the companion-example design boundary, see [docs/design/](docs/design/README
 
 Some of the examples out of the [*Fuzzy Data Matching with SQL*](https://www.oreilly.com/library/view/fuzzy-data-matching/9781098152260/) book from O'Reilly Media.
 
-The *Setup* directory contains DDL to create the necessary schemas and tables and populate the tables with the data used in the book. They should work as-is on
-most RDBMSes, but were generated using SQL Server Management Studio.
+The [setup scripts](Setup/Readme.md) create schemas, tables and views and load the book data.
+They target SQL Server and use `USE [TestDB]`, `GO` batch separators and `IDENTITY` columns.
+Review the `DROP` statements before running the scripts in a disposable database.
+For another database engine, adapt the scripts to its SQL dialect first.
 
 ## Acknowledgement
 
